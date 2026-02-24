@@ -1,0 +1,13 @@
+{
+	"installCommand": "pnpm install",
+	"buildCommand": "pnpm run build",
+	"outputDirectory": "dist",
+	"framework": null,
+	"rewrites": [
+		{
+			"source": "/(.*)",
+			"destination": "/index.html"
+		}
+	],
+	"builds": [{ "src": "package.json", "use": "@vercel/static-build" }]
+}
